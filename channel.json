@@ -1,6 +1,6 @@
 {
-  "version": "0.5.51",
-  "notes": "Prepare the isolated browser briefly after the workspace is ready.",
-  "bytes": 64829500,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.51-preview.1/PAKKI-update.zip"
+  "version": "0.5.53",
+  "notes": "Tighter settings spacing and full-width sliders. The isolated browser starts on request. The WebView2 runtime cold-start issue remains upstream.",
+  "bytes": 64827598,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.53-preview.1/PAKKI-update.zip"
 }
