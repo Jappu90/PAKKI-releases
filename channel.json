@@ -1,6 +1,6 @@
 {
-  "version": "0.5.49",
-  "notes": "A fixed-width clock keeps the network indicators stationary.",
-  "bytes": 64825814,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.49-preview.1/PAKKI-update.zip"
+  "version": "0.5.50",
+  "notes": "Tap the clock to open Date and time. A covered PAKKI field floats above the on-screen keyboard.",
+  "bytes": 64827624,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.50-preview.1/PAKKI-update.zip"
 }
