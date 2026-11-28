@@ -1,6 +1,6 @@
 {
-  "version": "0.5.54",
-  "notes": "Keep browser loading status current, avoid closing popups during handoff, and revalidate the update feed. The upstream cold-start delay remains in WebView2.",
-  "bytes": 64827727,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.54-preview.1/PAKKI-update.zip"
+  "version": "0.5.55",
+  "notes": "Keep Home and settings responsive while actions run. Open browser download locations in Windows File Explorer.",
+  "bytes": 64826092,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.55-preview.1/PAKKI-update.zip"
 }
