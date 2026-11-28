@@ -1,6 +1,6 @@
 {
-  "version": "0.5.56",
-  "notes": "Refresh Apps after delayed window closes.",
-  "bytes": 64826488,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.56-preview.1/PAKKI-update.zip"
+  "version": "0.5.57",
+  "notes": "PAKKI keeps its chosen launcher size when Windows display scaling changes. The floating dock keeps its physical size, and the Apps switcher follows the PAKKI scale.",
+  "bytes": 64826721,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.57-preview.1/PAKKI-update.zip"
 }
