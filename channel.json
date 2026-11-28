@@ -1,6 +1,6 @@
 {
-  "version": "0.5.55",
-  "notes": "Keep Home and settings responsive while actions run. Open browser download locations in Windows File Explorer.",
-  "bytes": 64826092,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.55-preview.1/PAKKI-update.zip"
+  "version": "0.5.56",
+  "notes": "Refresh Apps after delayed window closes.",
+  "bytes": 64826488,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.56-preview.1/PAKKI-update.zip"
 }
