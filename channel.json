@@ -1,6 +1,6 @@
 {
-  "version": "0.5.63",
-  "notes": "At 1920 \u00d7 1080, PAKKI 100% automatically restores the original launcher and Apps size. Windows scaling remains independent.",
-  "bytes": 64834306,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.63-preview.1/PAKKI-update.zip"
+  "version": "0.5.64",
+  "notes": "The floating dock follows the launcher by default. Display has a separate dock scale slider and a Follow launcher action.",
+  "bytes": 64835230,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.64-preview.1/PAKKI-update.zip"
 }
