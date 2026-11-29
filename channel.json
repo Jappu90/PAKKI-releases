@@ -1,6 +1,6 @@
 {
-  "version": "0.5.59",
-  "notes": "The launcher and Apps become ready sooner. Apps retains the current tiles when the Windows snapshot is unchanged. The first launch after upgrading may take longer while importing the clock display format.",
-  "bytes": 64829839,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.59-preview.1/PAKKI-update.zip"
+  "version": "0.5.60",
+  "notes": "Apps measures the grid before mounting tiles, reducing layout work for large window lists. The launcher loads the renderer and requested surface together.",
+  "bytes": 64832694,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.60-preview.1/PAKKI-update.zip"
 }
