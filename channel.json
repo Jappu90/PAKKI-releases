@@ -1,6 +1,6 @@
 {
-  "version": "0.5.61",
-  "notes": "Fixes browser address edits, popup shutdown, Apps close confirmations, and clock updates when the time zone changes.",
-  "bytes": 64833664,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.61-preview.1/PAKKI-update.zip"
+  "version": "0.5.62",
+  "notes": "Display shows both scale values. Match Windows applies the current Windows percentage to PAKKI once. Windows Display opens the controls for other apps.",
+  "bytes": 64834050,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.62-preview.1/PAKKI-update.zip"
 }
