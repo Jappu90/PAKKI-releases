@@ -1,6 +1,6 @@
 {
-  "version": "0.5.60",
-  "notes": "Apps measures the grid before mounting tiles, reducing layout work for large window lists. The launcher loads the renderer and requested surface together.",
-  "bytes": 64832694,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.60-preview.1/PAKKI-update.zip"
+  "version": "0.5.61",
+  "notes": "Fixes browser address edits, popup shutdown, Apps close confirmations, and clock updates when the time zone changes.",
+  "bytes": 64833664,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.61-preview.1/PAKKI-update.zip"
 }
