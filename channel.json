@@ -1,6 +1,6 @@
 {
-  "version": "0.5.62",
-  "notes": "Display shows both scale values. Match Windows applies the current Windows percentage to PAKKI once. Windows Display opens the controls for other apps.",
-  "bytes": 64834050,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.62-preview.1/PAKKI-update.zip"
+  "version": "0.5.63",
+  "notes": "At 1920 \u00d7 1080, PAKKI 100% automatically restores the original launcher and Apps size. Windows scaling remains independent.",
+  "bytes": 64834306,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.63-preview.1/PAKKI-update.zip"
 }
