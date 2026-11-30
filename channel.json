@@ -1,6 +1,6 @@
 {
-  "version": "0.5.67",
-  "notes": "Improved existing-app activation, restored scrollbar spacing, and added shared chooser sizes, clock visibility and dismissible errors.",
-  "bytes": 64837023,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.67-preview.1/PAKKI-update.zip"
+  "version": "0.5.68",
+  "notes": "Restores the shared scrollbar, centers the clock readout and adds full-width settings sliders with individual reset icons.",
+  "bytes": 64836935,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.68-preview.1/PAKKI-update.zip"
 }
