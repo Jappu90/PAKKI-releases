@@ -1,6 +1,6 @@
 {
-  "version": "0.5.70",
-  "notes": "Home tiles and browser controls use the available width. Network keeps its IP layout. The floating dock is an independent overlay.",
-  "bytes": 64836569,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.70-preview.1/PAKKI-update.zip"
+  "version": "0.5.71",
+  "notes": "Dock scaling preserves its center. The browser address bar stays on the right, and the time zone chooser shares a row with automatic time.",
+  "bytes": 64836765,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.71-preview.1/PAKKI-update.zip"
 }
