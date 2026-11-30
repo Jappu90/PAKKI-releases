@@ -1,6 +1,6 @@
 {
-  "version": "0.5.69",
-  "notes": "The interface uses one shared grid for controls, panels and tiles. Network fills the available panel width at the 1080p default.",
-  "bytes": 64837500,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.69-preview.1/PAKKI-update.zip"
+  "version": "0.5.70",
+  "notes": "Home tiles and browser controls use the available width. Network keeps its IP layout. The floating dock is an independent overlay.",
+  "bytes": 64836569,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.70-preview.1/PAKKI-update.zip"
 }
