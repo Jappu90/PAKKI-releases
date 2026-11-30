@@ -1,6 +1,6 @@
 {
-  "version": "0.5.68",
-  "notes": "Restores the shared scrollbar, centers the clock readout and adds full-width settings sliders with individual reset icons.",
-  "bytes": 64836935,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.68-preview.1/PAKKI-update.zip"
+  "version": "0.5.69",
+  "notes": "The interface uses one shared grid for controls, panels and tiles. Network fills the available panel width at the 1080p default.",
+  "bytes": 64837500,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.69-preview.1/PAKKI-update.zip"
 }
