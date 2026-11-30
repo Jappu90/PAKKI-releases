@@ -1,6 +1,6 @@
 {
-  "version": "0.5.64",
-  "notes": "The floating dock follows the launcher by default. Display has a separate dock scale slider and a Follow launcher action.",
-  "bytes": 64835230,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.64-preview.1/PAKKI-update.zip"
+  "version": "0.5.65",
+  "notes": "The browser toolbar follows the launcher UI scale. Webpage zoom remains controlled by Browser settings.",
+  "bytes": 64835521,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.65-preview.1/PAKKI-update.zip"
 }
