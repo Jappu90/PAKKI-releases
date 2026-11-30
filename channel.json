@@ -1,6 +1,6 @@
 {
-  "version": "0.5.65",
-  "notes": "The browser toolbar follows the launcher UI scale. Webpage zoom remains controlled by Browser settings.",
-  "bytes": 64835521,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.65-preview.1/PAKKI-update.zip"
+  "version": "0.5.66",
+  "notes": "Browser loading stays in the Stop button. Panel, list and tile spacing is more consistent across PAKKI.",
+  "bytes": 64835641,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.66-preview.1/PAKKI-update.zip"
 }
