@@ -1,6 +1,6 @@
 {
-  "version": "0.5.71",
-  "notes": "Dock scaling preserves its center. The browser address bar stays on the right, and the time zone chooser shares a row with automatic time.",
-  "bytes": 64836765,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.71-preview.1/PAKKI-update.zip"
+  "version": "0.5.72",
+  "notes": "Apps has a fixed four-by-three grid with paging. Popups cap long lists and settings share heading spacing.",
+  "bytes": 64833393,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.72-preview.1/PAKKI-update.zip"
 }
