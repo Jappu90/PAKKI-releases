@@ -1,6 +1,6 @@
 {
-  "version": "0.5.72",
-  "notes": "Apps has a fixed four-by-three grid with paging. Popups cap long lists and settings share heading spacing.",
-  "bytes": 64833393,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.72-preview.1/PAKKI-update.zip"
+  "version": "0.5.73",
+  "notes": "Shared popup grid and concise application identity in confirmation dialogs.",
+  "bytes": 64833495,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.73-preview.1/PAKKI-update.zip"
 }
