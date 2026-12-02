@@ -1,6 +1,6 @@
 {
-  "version": "0.5.74",
-  "notes": "Two-way USB showfile sync, verified local showfile snapshots, and safe eject.",
-  "bytes": 95209405,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.74-preview.1/PAKKI-update.zip"
+  "version": "0.5.75",
+  "notes": "File Sync folder pairing and shared popup layout improvements.",
+  "bytes": 95210321,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.75-preview.1/PAKKI-update.zip"
 }
