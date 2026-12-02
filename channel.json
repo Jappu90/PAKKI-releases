@@ -1,6 +1,6 @@
 {
-  "version": "0.5.76",
-  "notes": "File Sync storage checks and a compact action row with status below the controls.",
-  "bytes": 95216762,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.76-preview.1/PAKKI-update.zip"
+  "version": "0.5.77",
+  "notes": "Shared task feedback and File Sync pairing guidance.",
+  "bytes": 95217025,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.77-preview.1/PAKKI-update.zip"
 }
