@@ -1,6 +1,6 @@
 {
-  "version": "0.5.75",
-  "notes": "File Sync folder pairing and shared popup layout improvements.",
-  "bytes": 95210321,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.75-preview.1/PAKKI-update.zip"
+  "version": "0.5.76",
+  "notes": "File Sync storage checks and a compact action row with status below the controls.",
+  "bytes": 95216762,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.76-preview.1/PAKKI-update.zip"
 }
