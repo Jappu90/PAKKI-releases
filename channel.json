@@ -1,6 +1,6 @@
 {
-  "version": "0.5.81",
-  "notes": "File Sync adds per-pair directions, automatic sync pause, and verified deletion review. Display groups the scale sliders. The USB indicator uses space only when visible, the clock fits its selected format, and window closing uses quieter feedback.",
-  "bytes": 95238678,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.81-preview.2/PAKKI-update.zip"
+  "version": "0.5.82",
+  "notes": "Vendor download and licence pages can return to the installer. Apps shows clearer window names and Home identifies the tile being moved. Software updates keeps its primary action in one place. Applications and Wi-Fi controls use clearer action hierarchy.",
+  "bytes": 95240090,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.82-preview.2/PAKKI-update.zip"
 }
