@@ -1,6 +1,6 @@
 {
-  "version": "0.5.83",
-  "notes": "File Sync shows per-folder status and labels which side a conflict copy came from. Modify application saves Home pinning and the control address together.",
-  "bytes": 95243478,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.83-preview.1/PAKKI-update.zip"
+  "version": "0.5.84",
+  "notes": "Repair dirty USB drives from their File Sync folder pair or the USB menu. PAKKI appliance sessions with administrator access repair without elevation prompts. File Sync resumes after Windows confirms the drive is clean.",
+  "bytes": 95246145,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.84-preview.1/PAKKI-update.zip"
 }
