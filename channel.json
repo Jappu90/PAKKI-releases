@@ -1,6 +1,6 @@
 {
-  "version": "0.5.80",
-  "notes": "Keep new File Sync markers in the selected USB folder.",
-  "bytes": 95227530,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.80-preview.1/PAKKI-update.zip"
+  "version": "0.5.81",
+  "notes": "File Sync adds per-pair directions, automatic sync pause, and verified deletion review. Display groups the scale sliders. The USB indicator uses space only when visible, the clock fits its selected format, and window closing uses quieter feedback.",
+  "bytes": 95238678,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.81-preview.2/PAKKI-update.zip"
 }
