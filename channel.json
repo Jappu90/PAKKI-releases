@@ -1,6 +1,6 @@
 {
-  "version": "0.5.82",
-  "notes": "Vendor download and licence pages can return to the installer. Apps shows clearer window names and Home identifies the tile being moved. Software updates keeps its primary action in one place. Applications and Wi-Fi controls use clearer action hierarchy.",
-  "bytes": 95240090,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.82-preview.2/PAKKI-update.zip"
+  "version": "0.5.83",
+  "notes": "File Sync shows per-folder status and labels which side a conflict copy came from. Modify application saves Home pinning and the control address together.",
+  "bytes": 95243478,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.83-preview.1/PAKKI-update.zip"
 }
