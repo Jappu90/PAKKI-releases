@@ -1,11 +1,11 @@
 {
-  "version": "0.5.90",
-  "notes": "- Adds signed delta updates with verification of every reused file and automatic fallback to the full signed update.\n- Install 0.5.90 once using the full update. This enables smaller downloads on subsequent compatible releases.",
-  "bytes": 95250203,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.90-preview.1/PAKKI-update.zip",
+  "version": "0.5.91",
+  "notes": "- Aligns Home, Settings and other task panels with an equal inset on all sides.\n- Standardizes section headings and makes instructions easier to find beside the actions they describe.\n- Places Import & export directly below Software updates in System settings.\r\n",
+  "bytes": 95250086,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.91-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.89",
-    "bytes": 424270,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.90-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.90",
+    "bytes": 474197,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.91-preview.1/PAKKI-update-delta.zip"
   }
 }
