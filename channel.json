@@ -1,6 +1,6 @@
 {
-  "version": "0.5.88",
-  "notes": "- Home keeps tile names and categories readable when editing. The installed-application chooser prepares search and sort data once.\n- Browser prompts keep their title and decision buttons visible while the message scrolls. Tapping padding inside a popup keeps it open.\n- Retry is available when setup, Browser settings or File Sync status cannot load. File Sync combines bursts of notifications into a single follow-up read.\n- Applications enables Modify only when the entry has an available action. Browser windows reuse their generated theme and follow the download setting for automatic download requests.",
-  "bytes": 95247207,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.88-preview.1/PAKKI-update.zip"
+  "version": "0.5.89",
+  "notes": "- Cleaned up the outer edges of the floating dock and Apps switcher over light backgrounds. Both use the shared frame colors and a pixel-aligned native window shape.",
+  "bytes": 95247269,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.89-preview.1/PAKKI-update.zip"
 }
