@@ -1,11 +1,11 @@
 {
-  "version": "0.5.94",
-  "notes": "- Uses bounded shared status areas across settings and dialogs.\r\n- Keeps commands in place during long read and repair errors.\r\n- Removes messages already conveyed by selected or disabled controls.\r\n",
-  "bytes": 95253143,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.94-preview.1/PAKKI-update.zip",
+  "version": "0.5.95",
+  "notes": "- Keeps installed version and last checked in fixed positions during update checks.\r\n- Removes idle gaps in Applications, Display and Network.\r\n- Uses a shared section heading and removes the File Sync onboarding prompt.\r\n",
+  "bytes": 95253292,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.95-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.93",
-    "bytes": 477255,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.94-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.94",
+    "bytes": 477407,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.95-preview.1/PAKKI-update-delta.zip"
   }
 }
