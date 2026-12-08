@@ -1,11 +1,11 @@
 {
-  "version": "0.5.91",
-  "notes": "- Aligns Home, Settings and other task panels with an equal inset on all sides.\n- Standardizes section headings and makes instructions easier to find beside the actions they describe.\n- Places Import & export directly below Software updates in System settings.\r\n",
-  "bytes": 95250086,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.91-preview.1/PAKKI-update.zip",
+  "version": "0.5.92",
+  "notes": "- Aligns shared lists with their headings and uses clearer guidance text in dialogs.\n- Places search, refresh and file browsing together in the installed app picker. The compact Home editor shows the fields for the chosen app type.\n- Hold the clock to open Set time. Tap it to open Date and time in System.\n- Shortens the dock\u2019s mouse drag hold while preserving the touch gesture.\r\n",
+  "bytes": 95250224,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.92-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.90",
-    "bytes": 474197,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.91-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.91",
+    "bytes": 474335,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.92-preview.1/PAKKI-update-delta.zip"
   }
 }
