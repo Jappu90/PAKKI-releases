@@ -1,11 +1,11 @@
 {
-  "version": "0.5.93",
-  "notes": "- Keeps File Sync controls and the folder list steady while status changes.\n- Puts folder options and history under Manage, with repair and removal review beside affected pairs.\n- Keeps three recent routine overwrite backups per file. Existing versions, conflict copies, removal backups and USB recovery snapshots are preserved.\n- Keeps Version history filters and restore actions in view while versions scroll.\r\n",
-  "bytes": 95253089,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.93-preview.1/PAKKI-update.zip",
+  "version": "0.5.94",
+  "notes": "- Uses bounded shared status areas across settings and dialogs.\r\n- Keeps commands in place during long read and repair errors.\r\n- Removes messages already conveyed by selected or disabled controls.\r\n",
+  "bytes": 95253143,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.94-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.92",
-    "bytes": 477207,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.93-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.93",
+    "bytes": 477255,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.94-preview.1/PAKKI-update-delta.zip"
   }
 }
