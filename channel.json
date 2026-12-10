@@ -1,11 +1,11 @@
 {
-  "version": "0.5.96",
-  "notes": "- Uses a shared selected edge throughout settings, setup, and choosers without taking space from labels.\n- Keeps Show date and Show time at the standard width and the date selectors together.\n- Uses an eject symbol after Windows confirms USB safe removal.\n- Starts Software updates with Check now and removes the Remove download button.\n- Shows the installed release notes until a new package has been downloaded and verified.",
-  "bytes": 95254536,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.96-preview.1/PAKKI-update.zip",
+  "version": "0.5.97",
+  "notes": "- Opens the Windows Touch Keyboard first, with the classic On-Screen Keyboard as a fallback.\n- Keeps the launcher fullscreen while the keyboard is open.\n- Shows a read-only preview above the keyboard when it covers an active text field.",
+  "bytes": 119631483,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.97-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.95",
-    "bytes": 482232,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.96-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.96",
+    "bytes": 24866645,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.97-preview.1/PAKKI-update-delta.zip"
   }
 }
