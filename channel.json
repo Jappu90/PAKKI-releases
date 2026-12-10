@@ -1,11 +1,11 @@
 {
-  "version": "0.5.97",
-  "notes": "- Opens the Windows Touch Keyboard first, with the classic On-Screen Keyboard as a fallback.\n- Keeps the launcher fullscreen while the keyboard is open.\n- Shows a read-only preview above the keyboard when it covers an active text field.",
-  "bytes": 119631483,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.97-preview.1/PAKKI-update.zip",
+  "version": "0.5.98",
+  "notes": "- Adds the shared divider below titled settings and task group headings.\n- Keeps Check now and Release notes together at standard button widths.\n- Refreshes the covered-text preview as the field scrolls and clears stale excerpts when the keyboard moves.",
+  "bytes": 119631922,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.98-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.96",
-    "bytes": 24866645,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.97-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.97",
+    "bytes": 493568,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.98-preview.1/PAKKI-update-delta.zip"
   }
 }
