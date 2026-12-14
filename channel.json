@@ -1,11 +1,11 @@
 {
-  "version": "0.5.104",
-  "notes": "Fixes Close window becoming unavailable after reopening Apps. Simplifies software installation, update checks and browser settings.",
-  "bytes": 119636224,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.104-preview.1/PAKKI-update.zip",
+  "version": "0.5.105",
+  "notes": "Link installed vendor applications from Setup or Applications. Keep existing Home tiles and show consistent linked names. Licence notices now appear alongside the relevant actions.",
+  "bytes": 119636181,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.105-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.103",
-    "bytes": 495899,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.104-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.104",
+    "bytes": 488181,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.105-preview.1/PAKKI-update-delta.zip"
   }
 }
