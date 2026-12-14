@@ -1,11 +1,11 @@
 {
-  "version": "0.5.103",
-  "notes": "Apps now shows saved or Windows application names consistently on tiles and in the close prompt. Webpages keep their title and site.",
-  "bytes": 119636735,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.103-preview.1/PAKKI-update.zip",
+  "version": "0.5.104",
+  "notes": "Fixes Close window becoming unavailable after reopening Apps. Simplifies software installation, update checks and browser settings.",
+  "bytes": 119636224,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.104-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.102",
-    "bytes": 488698,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.103-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.103",
+    "bytes": 495899,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.104-preview.1/PAKKI-update-delta.zip"
   }
 }
