@@ -1,11 +1,11 @@
 {
-  "version": "0.5.101",
-  "notes": "The typing preview now follows the active end of backward selections in supported Windows editors and skips unnecessary work when the caret is visible. Choose the Touch Keyboard or On-Screen Keyboard in General. Settings also have shorter hints and smoother scrolling between nested lists.",
-  "bytes": 119636322,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.101-preview.1/PAKKI-update.zip",
+  "version": "0.5.102",
+  "notes": "Fixes flicker when flipping the floating dock and improves caret placement when selecting text backwards in external apps such as Edge.",
+  "bytes": 119636464,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.102-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.100",
-    "bytes": 495998,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.101-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.101",
+    "bytes": 496141,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.102-preview.1/PAKKI-update-delta.zip"
   }
 }
