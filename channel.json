@@ -1,11 +1,11 @@
 {
-  "version": "0.5.102",
-  "notes": "Fixes flicker when flipping the floating dock and improves caret placement when selecting text backwards in external apps such as Edge.",
-  "bytes": 119636464,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.102-preview.1/PAKKI-update.zip",
+  "version": "0.5.103",
+  "notes": "Apps now shows saved or Windows application names consistently on tiles and in the close prompt. Webpages keep their title and site.",
+  "bytes": 119636735,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.103-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.101",
-    "bytes": 496141,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.102-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.102",
+    "bytes": 488698,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.103-preview.1/PAKKI-update-delta.zip"
   }
 }
