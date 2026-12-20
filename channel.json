@@ -1,11 +1,11 @@
 {
-  "version": "0.5.105",
-  "notes": "Link installed vendor applications from Setup or Applications. Keep existing Home tiles and show consistent linked names. Licence notices now appear alongside the relevant actions.",
-  "bytes": 119636181,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.105-preview.1/PAKKI-update.zip",
+  "version": "0.5.106",
+  "notes": "Groups paired settings into joined controls that grow together for long labels, restores Apply to the Set time footer and improves Network spacing and popup dividers.",
+  "bytes": 119636305,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.106-preview.2/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.104",
-    "bytes": 488181,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.105-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.105",
+    "bytes": 495980,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.106-preview.2/PAKKI-update-delta.zip"
   }
 }
