@@ -1,11 +1,11 @@
 {
-  "version": "0.5.106",
-  "notes": "Groups paired settings into joined controls that grow together for long labels, restores Apply to the Set time footer and improves Network spacing and popup dividers.",
-  "bytes": 119636305,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.106-preview.2/PAKKI-update.zip",
+  "version": "0.5.107",
+  "notes": "Keeps navigation and clock clear of the centered dock, joins browser search to the address field and improves touch layouts, software actions and dialog recovery.",
+  "bytes": 119636804,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.107-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.105",
-    "bytes": 495980,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.106-preview.2/PAKKI-update-delta.zip"
+    "from": "0.5.106",
+    "bytes": 496479,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.107-preview.1/PAKKI-update-delta.zip"
   }
 }
