@@ -1,11 +1,11 @@
 {
-  "version": "0.5.108",
-  "notes": "Improves installed app matching and Home names, clarifies setup choices and keeps confirmed settings visible during refresh.",
-  "bytes": 119638984,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.108-preview.1/PAKKI-update.zip",
+  "version": "0.5.109",
+  "notes": "Keeps Network and System settings steady during refresh. Wi-Fi results update independently of IP settings. Improves nested dialogs, selection feedback, setup queues and dock taps.",
+  "bytes": 119639375,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.109-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.107",
-    "bytes": 498659,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.108-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.108",
+    "bytes": 502619,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.109-preview.1/PAKKI-update-delta.zip"
   }
 }
