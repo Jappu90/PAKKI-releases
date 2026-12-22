@@ -1,11 +1,11 @@
 {
-  "version": "0.5.110",
-  "notes": "Keeps clock and browser dialogs clear of the dock. Improves paired controls, long dates and confirmations. Long app names scroll without hiding fields or actions.",
-  "bytes": 119639394,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.110-preview.1/PAKKI-update.zip",
+  "version": "0.5.111",
+  "notes": "Fits Set time and settings controls more efficiently. Long titles now use an ellipsis without a title scrollbar. Keeps sidebar selection visible as lists change.",
+  "bytes": 119639502,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.111-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.109",
-    "bytes": 498952,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.110-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.110",
+    "bytes": 499060,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.111-preview.1/PAKKI-update-delta.zip"
   }
 }
