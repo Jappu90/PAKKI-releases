@@ -1,11 +1,11 @@
 {
-  "version": "0.5.112",
-  "notes": "At 150% scale, Network keeps wired, Wi-Fi and network selection side by side. Related settings share rows to reduce scrolling while keeping full-size touch controls.",
-  "bytes": 119639729,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.112-preview.1/PAKKI-update.zip",
+  "version": "0.5.113",
+  "notes": "Faster application discovery and smoother progress updates in long lists. Improved settings layouts, keyboard interactions and app linking.",
+  "bytes": 119643002,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.113-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.111",
-    "bytes": 499286,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.112-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.112",
+    "bytes": 508216,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.113-preview.1/PAKKI-update-delta.zip"
   }
 }
