@@ -1,11 +1,11 @@
 {
-  "version": "0.5.113",
-  "notes": "Faster application discovery and smoother progress updates in long lists. Improved settings layouts, keyboard interactions and app linking.",
-  "bytes": 119643002,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.113-preview.1/PAKKI-update.zip",
+  "version": "0.5.114",
+  "notes": "Smoother keyboard navigation through long option lists and less repeated work when browsing File Sync history.",
+  "bytes": 119643058,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.114-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.112",
-    "bytes": 508216,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.113-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.113",
+    "bytes": 493234,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.114-preview.1/PAKKI-update-delta.zip"
   }
 }
