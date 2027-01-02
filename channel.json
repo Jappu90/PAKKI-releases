@@ -1,11 +1,11 @@
 {
-  "version": "0.5.114",
-  "notes": "Smoother keyboard navigation through long option lists and less repeated work when browsing File Sync history.",
-  "bytes": 119643058,
-  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.114-preview.1/PAKKI-update.zip",
+  "version": "0.5.115",
+  "notes": "The complete installer updates the recovery tool to release its startup lock and reserve maintenance before shutdown. Existing installations need the complete installer for this fix.",
+  "bytes": 119643092,
+  "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.115-preview.1/PAKKI-update.zip",
   "delta": {
-    "from": "0.5.113",
-    "bytes": 493234,
-    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.114-preview.1/PAKKI-update-delta.zip"
+    "from": "0.5.114",
+    "bytes": 446841,
+    "source": "https://github.com/Jappu90/PAKKI-releases/releases/download/v0.5.115-preview.1/PAKKI-update-delta.zip"
   }
 }
